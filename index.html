@@ -325,6 +325,11 @@ dl.gloss.stack dt{justify-self:start;margin-top:7px}
 #how-body{padding-bottom:44px;-webkit-mask-image:linear-gradient(#000 calc(100% - 24px),transparent);mask-image:linear-gradient(#000 calc(100% - 24px),transparent)}
 .set-row{cursor:pointer}
 @media (max-width:379px){ #tools{grid-template-columns:repeat(4,1fr) 1px repeat(3,1fr)} }
+/* iOS home-screen app: 100% and 100dvh stop short by the top inset; 100vh is the whole screen */
+@media (max-width:480px) and (display-mode:standalone){
+  html,body{height:100vh}
+  #phone{height:100vh}
+}
 </style>
 
 <link rel="manifest" href="manifest.webmanifest">
